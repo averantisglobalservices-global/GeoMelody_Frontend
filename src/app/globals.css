@@ -1,26 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+
+
 
 body {
-  background: var(--background);
+  background: #19062A;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+   font-family: "Nunito", sans-serif;
+}
+.font-anton{
+ font-family: "Anton", sans-serif;
+}
+.butn:link, .butn:visited {
+    color: #0D031B;
+    background-color: #f7ff06;
+    border: none;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2.5rem;
+    font-size: 24px;
+    text-decoration: none;
+    transition: all .3s ease-in-out;
+    display: inline-flex;
+    position: relative;
+    overflow: hidden;
+    font-weight: 600;
+    z-index: 9;
+}
+.butn::before {
+  background: #2c2c2c;
+  content: "";
+  height: 155px;
+  opacity: 0;
+  position: absolute;
+  top: -50px;
+  transform: rotate(35deg);
+  width: 50px;
+  transition: all 3000ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+.butn:after {
+    content: "";
+    opacity: 0;
+    background: #696c10;
+    width: 5rem;
+    height: 11rem;
+    transition: all 3s cubic-bezier(.19, 1, .22, 1);
+    position: absolute;
+    top: -50px;
+    transform: rotate(35deg);
+}
+.butn__new::before {
+  left: -50%;
+}
+
+.butn__new::after {
+  left: -100%;
+}
+
+.butn:hover,
+.butn:active {
+  transform: translateY(-3px);
+  color: #2b2b2b;
+  box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.3);
+}
+
+.butn__new:hover::before {
+  left: 120%;
+  opacity: 0.5s;
+}
+
+.butn__new:hover::after {
+  left: 200%;
+  opacity: 0.6;
+}
+.butn span {
+  z-index: 20;
+}
+.gradient-text {
+    color: #fff;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(#fff 0%, #373737 100% 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    position: relative;
+    z-index: 9;
+}
+img.ellepse-blur {
+    width: 1000px;
+    position: absolute;
+    top: -486px;
+}
+img.vector-image {
+    position: absolute;
+    top: -289px;
+}
+.banner-gif {
+    bottom: -142px;
+}
+.blur-div {
+    filter: blur(5px);
+    z-index: 9;
+    background: linear-gradient(60deg, #180a2b 0%, #1a062b 100%);
+    width: 45%;
+    height: 49px;
+    position: absolute;
+    bottom: -43px;
+    right: 0;
+}
+img.elipse-9 {
+    position: absolute;
+    bottom: -115%;
+    right: 0;
+    /* z-index: 99; */
+    /* height: 700px; */
+    z-index: -1;
+}
+.overlay-box {
+    background: #000000b3;
+    padding: 15px;
+    position: absolute;
+    inset: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.slick-dots li button:before {
+ display: none !important;
+}
+
+.slick-dots li button {
+    color: #0000;
+    cursor: pointer;
+    background: #e9e946;
+    border: 0;
+    outline: none;
+    width: 8px;
+    height: 8px;
+    padding: 5px;
+    font-size: 0;
+    line-height: 0;
+    display: block;
+    border-radius: 50%;
+}
+
+.slick-dots li.slick-active button:before {
+     color: #e9e946 !important;
+    opacity:1 !important;
+      width: 30px !important;
 }
