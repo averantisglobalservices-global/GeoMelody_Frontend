@@ -1,15 +1,32 @@
 'use client'
 import { ChevronDown } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 export default function Header() {
 
  const [open, setOpen] = useState(false);
+ const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    handleScroll();
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
 
 
   return (
-    <div className="container-fluid mx-auto px-20 py-6 fixed left-0 right-0 top-0 z-30">
+    <div className={`container-fluid mx-auto px-20 py-6 fixed left-0 right-0 top-0 z-30 transition-all duration-300 ${
+        scrolled
+          ? "bg-[#2c0c45] shadow-lg"
+          : "bg-transparent"
+      }`}>
       <div className="flex items-center justify-between text-white">
         <motion.div 
         initial={{ opacity: 0, y: -20 }}

@@ -24,7 +24,7 @@ const settings = {
 
 
     return (
-         <div className="overflow-hidden py-30">
+         <div className=" py-30 relative ">
               <h2 className=" text-[62px] font-anton leading-none gradient-text text-center">Join Events</h2>
                   <p className="text-[24px] text-white my-4 text-center">Explore live performances, musical events and entertainment experiences that celebrate creativity, talent and the connection between artists and audiences.</p>
 
@@ -192,6 +192,7 @@ const settings = {
         </div>
       </Slider>
     </div>
+    <img src="/Ellipse-10.png" className="elipses-10" />
         </div>
     )
 }

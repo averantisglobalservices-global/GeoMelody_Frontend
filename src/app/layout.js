@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "../../component/Header";
+import Footer from "../../component/Footer";
 
 
 export const metadata = {
@@ -20,7 +21,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full">
         <Header />
         {children}
-        
+        <Footer />
         </body>
     </html>
   );

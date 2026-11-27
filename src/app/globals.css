@@ -137,20 +137,40 @@ img.elipse-9 {
 .slick-dots li button {
     color: #0000;
     cursor: pointer;
-    background: #e9e946;
+    background: #e9e946 !important;
     border: 0;
     outline: none;
-    width: 8px;
-    height: 8px;
+    width: 8px !important;
+    height: 8px !important;
     padding: 5px;
     font-size: 0;
     line-height: 0;
     display: block;
     border-radius: 50%;
 }
+.slick-dots li {
+width: auto !important;
+}
 
-.slick-dots li.slick-active button:before {
+.slick-dots li.slick-active button {
      color: #e9e946 !important;
     opacity:1 !important;
-      width: 30px !important;
+    width: 30px !important;
+    height: 8px !important;
+    border-radius: 10px !important;
+}
+img.elipses-10 {
+    position: absolute;
+    top: -37%;
+    height: 1000px;
+    z-index: -1;
+}
+.slick-dots {
+    bottom: -39px !important;
+}
+img.elipses-12 {
+    z-index: -1;
+    position: absolute;
+    top: -129%;
+    left: 0;
 }
