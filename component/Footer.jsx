@@ -1,6 +1,8 @@
 'use client';
 import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
+import FaqSection from "./FaqSection";
+import DownloadSection from "./DownloadSection";
 export default function Footer () {
      const [year, setYear] = useState("");
   useEffect(() => {
@@ -8,6 +10,9 @@ export default function Footer () {
   }, []);
 
     return (
+        <>
+        <DownloadSection />
+        <FaqSection />
         <footer className="container-fluid mx-auto px-20 py-10 relative">
             <div className="flex justify-between">
                 <div>
@@ -43,5 +48,6 @@ export default function Footer () {
                 </div>
              </div>
         </footer>
+        </>
     );
 }

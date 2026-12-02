@@ -65,6 +65,7 @@ export default function WhatWeDo(){
                 </div>
             </div>
                      <img src="/Ellipse-9.png" alt="elipses" className="elipse-9" />
+                         <img src="/line-shape.png" alt="elipses" className="line-1" />
         </div>
     )
 }

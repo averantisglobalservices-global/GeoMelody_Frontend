@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 export default function Header() {
 
  const [open, setOpen] = useState(false);
+  const [openOne, setOpenOne] = useState(false);
  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -61,7 +62,7 @@ export default function Header() {
           onMouseLeave={() => setOpen(false)}
         >
           <a
-            href="/portfolio"
+            href="/"
             className="flex items-center gap-1 hover:text-[#CACA00]"
           >
             Services
@@ -84,25 +85,57 @@ export default function Header() {
                 className="absolute left-0 top-full z-50 w-48 rounded bg-[#2c0c48] py-2 text-white shadow-lg"
               >
                 <li className="px-4 py-2 hover:bg-[#CACA00] hover:text-[#19062A]">
-                  <a href="/services/consulting">Consulting</a>
+                  <a href="/services/artist-ar">Artist Services & AR</a>
                 </li>
 
                 <li className="px-4 py-2 hover:bg-[#CACA00] hover:text-[#19062A]">
-                  <a href="/services/development">Development</a>
+                  <a href="/services/artist-development">Artist Development</a>
                 </li>
 
                 <li className="px-4 py-2 hover:bg-[#CACA00] hover:text-[#19062A]">
-                  <a href="/services/design">Design</a>
+                  <a href="/services/social-analytics">Social Analytics</a>
                 </li>
               </motion.ul>
             )}
           </AnimatePresence>
         </li>
-            <li>
-              <a href="/igr-radio" className="hover:text-[#CACA00]">
-                IGR Radio
-              </a>
-            </li>
+           <li
+          className="relative"
+          onMouseEnter={() => setOpenOne(true)}
+          onMouseLeave={() => setOpenOne(false)}
+        >
+          <a
+            href="/"
+            className="flex items-center gap-1 hover:text-[#CACA00]"
+          >
+             IGR Radio
+
+            <motion.span
+              animate={{ rotate: openOne ? 180 : 0 }}
+              transition={{ duration: 0.3 }}
+            >
+              <ChevronDown size={16} />
+            </motion.span>
+          </a>
+
+          <AnimatePresence>
+            {openOne && (
+              <motion.ul
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 10 }}
+                transition={{ duration: 0.25 }}
+                className="absolute left-0 top-full z-50 w-48 rounded bg-[#2c0c48] py-2 text-white shadow-lg"
+              >
+                <li className="px-4 py-2 hover:bg-[#CACA00] hover:text-[#19062A]">
+                  <a href="/igr/podcast-sheduling">Podcast Sheduling</a>
+                </li>
+
+              </motion.ul>
+            )}
+          </AnimatePresence>
+        </li>
+           
             <li>
               <a href="/contact" className="hover:text-[#CACA00]">
                 Research Hub

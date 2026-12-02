@@ -174,3 +174,21 @@ img.elipses-12 {
     top: -129%;
     left: 0;
 }
+img.line-1 {
+    position: absolute;
+    right: 0;
+    bottom: -238px;
+    height: 504px;
+}
+img.elepse-podcast {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    height: 1489px;
+}
+img.line-two {
+    position: absolute;
+    top: -178px;
+    right: -76px;
+}
